@@ -3,7 +3,7 @@
 ## Leveraging Conscious Attention for Organizational Agility and Performance
 
 - **Date:** October 2023  
-- **Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
+- **Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))  
 - **Subject:** Applied Behavioral Science / Executive Leadership  
 - **Read Time:** 12 Minutes
 
@@ -156,4 +156,4 @@ For the executive, the implications are threefold:
 
 **Formal TUOS Press Citation:**
 
-F. Dion, Ph.D. (2023). *White Paper: The Observer-Participant Strategic Framework*. TUOS Press. [https://doi.org/10.5281/zenodo.18398422](https://doi.org/10.5281/zenodo.18398422)
+Dion Fryson, Ph.D. (2023). *White Paper: The Observer-Participant Strategic Framework*. TUOS Press. [https://doi.org/10.5281/zenodo.18398422](https://doi.org/10.5281/zenodo.18398422)
